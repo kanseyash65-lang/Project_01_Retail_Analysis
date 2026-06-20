@@ -18,4 +18,6 @@ A retail chain experienced profitability challenges despite strong revenue growt
 2. Review Tables and Bookcases profitability
 3. Monitor regional margins monthly
 
+## DASHBOARD REVIEW
+<img width="1518" height="732" alt="image" src="https://github.com/user-attachments/assets/9b32fefa-0dc8-4b19-aee8-2153c572a361" />
 
